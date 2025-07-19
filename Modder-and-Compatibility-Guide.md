@@ -1,5 +1,3 @@
-# Modder & Compatibility Guide
-
 This page provides guidance for modders on using and extending features in this mod, including custom metal materials and character class traits.
 
 ---
