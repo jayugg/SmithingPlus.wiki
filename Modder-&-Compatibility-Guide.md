@@ -32,6 +32,8 @@ You can add new materials in `config/metalmaterials.json`:
 - **`metalbit`**: The item used as a bit (can be any item).
 - **`workitem`**: An item with the `WorkItem` class, used for smithing with the ingot or metalbit.
 
+**Note**: only items are supported, block codes won't be recognised.
+
 ### **Where Metal Materials Are Used**
 
 - Crucible scraping (output from melting)
