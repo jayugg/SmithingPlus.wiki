@@ -42,9 +42,9 @@ Metal materials play a role in the following mechanics:
   - During helve hammer bits recovery (from workitem in use)
   - When arrows break
 - Determining the **material of generated work items**
-- When tools drop **broken tool heads**
-- For **cast tool head refining** on an anvil
-- For smithing with **nuggets, metal bits, and rods**
+  - When tools drop **broken tool heads**
+  - For **cast tool head refining** on an anvil
+  - For smithing with **nuggets, metal bits, and rods**
 - Providing **extra handbook information** on smithing
 - Displaying the **ingredient count** for a smithing recipe in the recipe selector
 
