@@ -34,11 +34,19 @@ You can add new materials in `config/metalmaterials.json`:
 
 ### **Where Metal Materials Are Used**
 
-- Crucible scraping (output from melting)
-- Bits recovery from workitems (including helve hammer & arrows)
-- Dropping broken tool heads or during refining
-- Smithing with nuggets, bits, or rods
-- Displaying smithing info in the handbook and recipe selector
+Metal materials play a role in the following mechanics:
+
+- Determining the **metalbit recovered**:
+  - From crucible scraping (output of crucible melting)
+  - During bits recovery (from workitem in use)
+  - During helve hammer bits recovery (from workitem in use)
+  - When arrows break
+- Determining the **material of generated work items**
+- When tools drop **broken tool heads**
+- For **cast tool head refining** on an anvil
+- For smithing with **nuggets, metal bits, and rods**
+- Providing **extra handbook information** on smithing
+- Displaying the **ingredient count** for a smithing recipe in the recipe selector
 
 ---
 
