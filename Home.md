@@ -1,3 +1,3 @@
 **Welcome to the SmithingPlus wiki!**
 
-[Modding and Compatibility Guide](https://github.com/jayugg/SmithingPlus/wiki/Modder-and-Compatibility-Guide)
+[Compatibility info for modders](https://github.com/jayugg/SmithingPlus/wiki/Modder-and-Compatibility-Guide)
