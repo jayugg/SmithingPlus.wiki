@@ -1,7 +1,51 @@
 This page provides guidance for modders on using and extending features in this mod, including custom metal materials and character class traits.
 
 ---
-
+## Recipe attributes
+The mod enables the use of some recipe attributes to achieve certain effect. These are used internally but can also be used by other modders for compatibility reasons. These are:
+#### Smithing recipes
+- `repairOnly` - Recipe will only be available when repairing a broken tool head. The mod uses this to make the Forlorn Hope estoc repairable but uncraftable with this recipe:
+```json
+{
+  "code": "forlornblade",
+  "ingredient": {
+    "type": "item",
+    "code": "game:ingot-*",
+    "name": "metal",
+    "recipeAttributes": { "repairOnly": true },
+    "allowedVariants": [ "meteoriciron" ]
+  },
+  "pattern": [ [ "________########", "################", "________########" ] ],
+  "output": { "type": "item", "code": "forlornblade-{metal}" }
+}
+```
+- `nuggetRecipe` - Recipe will only be available when smithing with a bit or nugget. The mod uses this to make smaller recipes for arrows and butchering hooks, that are useless when using ingots but come in handy when using nuggets. Example:
+```json
+  {
+    "ingredient": {
+      "type": "item",
+      "code": "game:ingot-*",
+      "recipeAttributes": { "nuggetRecipe": true },
+      "name": "metal",
+      "allowedVariants": [
+        "copper",
+        "tinbronze",
+        "bismuthbronze",
+        "blackbronze",
+        "silver",
+        "gold",
+        "iron",
+        "meteoriciron",
+        "steel"
+      ]
+    },
+    "pattern": [ [ "____", "_##_", "_#__", "____" ] ],
+    "name": "1 Arrowhead",
+    "output": { "type": "item", "code": "game:arrowhead-{metal}", "stacksize": 1 }
+  }
+```
+#### Crafting recipes
+- `recyclingRecipe` - Currently unused by the mod, and unnecessary for chisel recipes. Useful for balancing reasons, capping the amount of recycled metal bits that the recipe can output based on the cheapest smithing recipe that produces the recycled item. Note: this only works for 'workable' bits, that the mod makes available for smithing.
 ## Custom Metal Materials
 
 You can now conveniently define **custom metal materials** for use in bits recovery and other mechanics.
